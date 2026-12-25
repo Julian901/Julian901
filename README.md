@@ -20,7 +20,6 @@ nikita = {
     "location"   : "Earth 🌎",
     "age"        : 24,
     "open_source": ["pandas", "scikit-learn", "great-expectations"],
-    "passion"    : ["ML", "NLP", "Data Analysis"],
     "currently"  : "Contributing to open-source & building cool things",
 }
 ```

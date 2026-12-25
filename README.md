@@ -2,7 +2,6 @@
 
 # Hello, my name is Nikita 👋
 
-### · Senior Data Scientist ·
 
 [![Profile Views](https://komarev.com/ghpvc/?username=Julian901&color=blueviolet&style=flat-square&label=Profile+Views)](https://github.com/Julian901)
 [![Age](https://img.shields.io/badge/Age-24-blue?style=flat-square)](https://github.com/Julian901)
@@ -18,7 +17,6 @@
 
 ```python
 nikita = {
-    "role"       : "Senior Data Scientist",
     "location"   : "Earth 🌎",
     "age"        : 24,
     "open_source": ["pandas", "scikit-learn", "great-expectations"],
@@ -26,6 +24,19 @@ nikita = {
     "currently"  : "Contributing to open-source & building cool things",
 }
 ```
+
+---
+
+## 📦 Projects
+
+- [dscli-marulin](https://github.com/Julian901/dscli-marulin): terminal coding assistant on top of the DeepSeek web chat, no API key (Go)
+- [youtube-digest](https://github.com/Julian901/youtube-digest): weekly digest of YouTube channels with local Whisper and local Qwen, sent to Telegram (Python)
+- [pikadash-app](https://github.com/Julian901/pikadash-app): Linux desktop app for Telegram, Gmail, Instagram and YouTube outreach (Python, QML)
+- [claude-token-saver](https://github.com/Julian901/claude-token-saver): hooks that cut token use in Claude Code, with measurements (Python)
+- [draw-on-screenshot-gnome46](https://github.com/Julian901/draw-on-screenshot-gnome46): drawing inside the GNOME 46 screenshot tool (JavaScript)
+- [reddy-linux](https://github.com/Julian901/reddy-linux): unofficial Reddy Web client for Linux with a tray icon (Electron)
+
+Websites I made: [marulinnikita.ru/portfolio](https://marulinnikita.ru/portfolio)
 
 ---
 
@@ -58,3 +69,4 @@ nikita = {
 
 <div align="center">
   <sub>Made with ❤️</sub>
+</div>
